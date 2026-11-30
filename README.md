@@ -1,6 +1,6 @@
-# Broky: spēles aprāksts
+# Legacy: spēles aprāksts
 
-Spele Broky no Aleksandrs Abbas ir balstīta uz pazīstamo [Super Mario Bros](https://supermarioplay.com/). Spēles žanrs ir platformer.Spelēs laikā būs daudz dažādi apstakļi tapēc ir jabūt uzmanīgam, lēcot virs heiteriem un citiem pretiniekiem. Tajā ir saglabati dāžadi elementi no super mario piemerām lēgšana uz platformam, bēt modificēti ir spēlētaja mērķis un visas modeles.
+Spele Legacy no Aleksandrs Abbas ir balstīta uz pazīstamo [Super Mario Bros](https://supermarioplay.com/) un [Doodle Jump](https://doodlejump24.io/) sajaukšanos. Spēles žanrs ir shooter,platformer.Spelēs laikā būs daudz dažādi apstakļi tapēc ir jabūt uzmanīgam, lēcot virs heiteriem un citiem pretiniekiem. Tajā ir saglabati dāžadi elementi no super mario piemerām lēgšana uz platformam, bēt modificēti ir spēlētaja mērķis un visas modeles.
 
 # Speles mērķis, notekumi un spēles cikls
 
@@ -42,6 +42,7 @@ Kad spēlētajs lēc uz heitera galvu, viņam piešķiras atrumā boost
 # Spēles ekrāna makets
 
 ![skice](mvp.png)
+
 Attelā ir redzami heiteri sarkanajos kostimos, mērķi ari ir uzzimēti ar sarkanu krāsu, un centrā ir pāts spelētajs ar Faze Clan marķejumu.
 
 # Iss tehniskais plāns
@@ -59,10 +60,33 @@ Spēles izstradāšanai ir izmantōta C++ valoda. Spēlei nepieciešami 3 mainī
 ```
 
 # MVP un darba plāns
-1. Lēgšāna
+## MVP mehanikās
+1. Lēgšana
 2. Šaušana
 3. Temēšana
 4. Kustība
 
+## Plāns 
+1. Posms
 
-#
+        Būs istenotas kustība un lēgšana
+2. Posms
+        
+        Būs uzzimēti limeņi, heiteri, mērķi un pats spelētajs, un uzrakstīti skripti 
+3. Posms
+
+        Būs istenota temēšana, punktu sistēma un viss būs galīgi pulēts.
+
+## Idejas pievienošanai
+1. Co-op, jo CS ir komandu spēle un viens cilvēks vienīgi ar savu spēku uzvarēt major trofeju.
+
+2. Vairāku spēletaju karjeras, ne tikai broky. Kur  kātram būs savi gadi un savs ierocis.
+
+
+# Parbaudes plāns
+
+| Situācija | Spelētaja Darbība | Rezultāts |
+| --- | --- | --- |
+| lode trāpija pa mērķi | izšaut lodi | palielinājas punktu skaits |
+| spēlētājs uzlēca uz heitera galvas| - | spēlētājām palielinājas ātrums |
+| spēlētājām beidzās laiks | spēlētājām nepietīka punktus līdz kaut vienām major trofejam| Statistikā parādas BOT |
