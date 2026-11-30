@@ -41,7 +41,7 @@ Kad spēlētajs lēc uz heitera galvu, viņam piešķiras atrumā boost
 
 # Spēles ekrāna makets
 
-![skice](mvp.png)
+![skice](images/mvp.png)
 
 Attelā ir redzami heiteri sarkanajos kostimos, mērķi ari ir uzzimēti ar sarkanu krāsu, un centrā ir pāts spelētajs ar Faze Clan marķejumu.
 
@@ -90,3 +90,9 @@ Spēles izstradāšanai ir izmantōta C++ valoda. Spēlei nepieciešami 3 mainī
 | lode trāpija pa mērķi | izšaut lodi | palielinājas punktu skaits |
 | spēlētājs uzlēca uz heitera galvas| - | spēlētājām palielinājas ātrums |
 | spēlētājām beidzās laiks | spēlētājām nepietīka punktus līdz kaut vienām major trofejam| Statistikā parādas BOT |
+
+# Avoti 
+* https://doodlejump.fun/
+* https://supermarioplay.com/
+* https://fazeclan.com/pages/team
+* https://cplusplus.com/doc/tutorial/
