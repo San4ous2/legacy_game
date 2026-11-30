@@ -10,15 +10,15 @@ Speles merķis ir lēgt līdzi otrājam vai vairāk CS **Major** trofejam. Punkt
 2. Sākas paiet laiks, pēc primās Major trofejas uzvarās tatad 2022.gāds
 3. Broky lēc pa heiterā galvām un dažreiz gaisā nošauj mērķus, iegustot punktus.
 4. Kātra gāda beigas ir Major turnīrs, lai to dabūt vajāg piemēroto punktu skaitu.
-5. Kād 4 gadi ir pagajuši, tiek izvadīta statistika ar Major trofeju skaitu un tituls vai nu **GOAT**(Ja ir ieguti 3 vai vairāki Major trofeji) vai no **BOT**(Ja ir iguti mazāk par 3 Major trofeji).
+5. Kād 4 gadi ir pagajuši, tiek izvadīta statistika ar Major trofeju skaitu un tituls vai nu **GOAT**(Ja ir ieguti 3 vai vairāki Major trofeji) vai no **BOT**(Ja ir ieguti mazāk par 3 Major trofeji).
 
 # Vadība
 
 | Darbība | Taustiņš | Rezultāts |
 | --- | --- | --- |
-| Klikšķināt ar peli | Poga ``RESTART`` | Spēles atkartota sākšana |
-| Uzspīediet | Pogas ``Space``, ``A`` un ``D`` | Lēgt, iet pa kreisi un iet pa labi |
-| Tēmēt un noklīkšķināt peli | Kursors un kreisa pēles poga  | Nošaut vienu lodi |
+| Klikšķināt ar peli | Poga ``RESTART`` | Spēles atkartota sākšana. |
+| Uzspīediet | Pogas ``Space``, ``A`` un ``D`` | Lēgt, iet pa kreisi un iet pa labi. |
+| Tēmēt un noklīkšķināt peli | Kursors un kreisa pēles poga  | Nošaut vienu lodi. |
 
 # Spēles objekti un mehānikas
 
