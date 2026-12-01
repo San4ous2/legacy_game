@@ -77,7 +77,7 @@ Spēles izstradāšanai ir izmantōta C++ valoda. Spēlei nepieciešami 3 mainī
         Būs istenota temēšana, punktu sistēma un viss būs galīgi pulēts.
 
 ## Idejas pievienošanai
-1. Co-op, jo CS ir komandu spēle un viens cilvēks vienīgi ar savu spēku uzvarēt Major trofeju.
+1. Co-op, jo CS ir komandu spēle un viens cilvēks nevar vienīgi ar savu spēku uzvarēt Major trofeju.
 
 2. Vairāku spēletaju karjeras, ne tikai broky. Kur  kātram būs savi gadi un savs ierocis.
 
